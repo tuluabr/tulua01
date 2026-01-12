@@ -1,0 +1,5 @@
+{
+  "name": "No-IP DNS Manager Pro",
+  "description": "A sophisticated dashboard to manage No-IP DNS hostnames, featuring expiration tracking, 1-year countdown management, and bulk refresh capabilities with a modern, high-end UI.",
+  "requestFramePermissions": []
+}
